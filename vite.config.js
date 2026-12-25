@@ -27,7 +27,7 @@ export default defineConfig(
                 'info-pratique/a-propos': 'info-pratique/a-propos.html',
                 'programme/2025-2026': 'programme/2025-2026.html',
                 'programme/2026-2027': 'programme/2026-2027.html',
-                'article/26-12-2026': 'article/26-12-2026',
+                'article/26-12-2026': 'article/26-12-2026.html',
                 'film/125_rue_montmartre': 'film/125_rue_montmartre.html',
                 'film/ama_gloria': 'film/ama_gloria.html',
                 'film/as_bestas': 'film/as_bestas.html',
