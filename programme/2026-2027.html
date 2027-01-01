@@ -2444,7 +2444,9 @@ body.impression-bulletin > *:not(.bulletin){display:none !important}
   </div>
 </div>
 
+<script type="module" src="../src/js/main.mjs"></script>
 <script>
+
 function ouvrirAdhesion() {
   document.getElementById('modale-adhesion').classList.add('show');
   document.body.style.overflow = 'hidden';
@@ -2850,6 +2852,7 @@ function allerAuBulletin() {
   }, 300);
 }
 function ouvrirBulletinSeul() {
+
   var bulletin = document.getElementById('bulletin');
   if (!bulletin) return;
   // Récupérer tous les <style> et <link> du document pour préserver le rendu
@@ -2857,6 +2860,7 @@ function ouvrirBulletinSeul() {
   document.querySelectorAll('style, link[rel="stylesheet"]').forEach(function(node) {
     styles += node.outerHTML;
   });
+  if (!bulletin) return;
   // Récupérer les variables CSS et la police via le <head>
   var win = window.open('', '_blank');
   if (!win) {

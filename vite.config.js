@@ -16,6 +16,26 @@ export default defineConfig(
                 'iOS>=16.4'
             ]
         }),
+        {
+            name: 'custom-plugin',
+            apply: 'build',
+            enforce: 'post',
+            generateBundle(_, bundle) {
+                const page = bundle['programme/2026-2027.html']
+                if (page?.type === 'asset' && typeof page.source === 'string')
+                {
+                    page.source = page.source
+                        .replace(
+                            /<script\s+nomodule\b[^>]*>[\s\S]*?<\/script>/g,
+                            ''
+                        )
+                        .replace(
+                            '  \n  \n  \n</body></html>',
+                            ''
+                        )
+                }
+            }
+        }
     ],
     build: {
         rollupOptions: {
